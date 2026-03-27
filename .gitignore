@@ -1,0 +1,30 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# Data (large files)
+data/raw/
+data/processed/
+data/index/
+data/logs/
+
+# Models cache
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+.claude/
