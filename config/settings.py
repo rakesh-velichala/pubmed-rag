@@ -35,10 +35,12 @@ class Settings(BaseSettings):
 
     # --- Retrieval ---
     top_k: int = 5
-    use_hybrid_search: bool = False
+    relevance_threshold: float = 0.75  # chunks below this score are filtered out
+    retrieval_mode: str = "dense"  # "dense", "hybrid", or "augmented"
     use_reranker: bool = False
     reranker_model: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
     hybrid_initial_k: int = 20  # fetch more candidates before reranking
+    bm25_top_n: int = 2  # number of BM25 results to add in augmented mode
 
     # --- Data paths ---
     data_dir: str = str(PROJECT_ROOT / "data")

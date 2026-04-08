@@ -1,0 +1,152 @@
+[
+    {
+        "question": "Can blood tests predict who will develop type 1 diabetes?",
+        "in_corpus": true,
+        "rationale": "Index has paper on electrochemiluminescence assays predicting type 1 diabetes"
+    },
+    {
+        "question": "What are the treatment options for ruptured abdominal aortic aneurysm?",
+        "in_corpus": true,
+        "rationale": "Index has paper on endovascular treatment for ruptured abdominal aneurysm"
+    },
+    {
+        "question": "Does sleep apnea increase the risk of heart disease?",
+        "in_corpus": true,
+        "rationale": "Index has paper on obstructive sleep apnea and cardiovascular morbidity"
+    },
+    {
+        "question": "How does Hepatitis C spread in Africa?",
+        "in_corpus": true,
+        "rationale": "Index has paper on HCV prevalence in Sub-Saharan Africa"
+    },
+    {
+        "question": "Are antipsychotic drugs effective for treating mental disorders?",
+        "in_corpus": true,
+        "rationale": "Index has paper on atypical antipsychotics and serotonin receptors"
+    },
+    {
+        "question": "Does physical education improve movement skills in children?",
+        "in_corpus": true,
+        "rationale": "Index has paper on PE lessons and fundamental movement skills"
+    },
+    {
+        "question": "How is restless legs syndrome diagnosed and treated?",
+        "in_corpus": true,
+        "rationale": "Index has paper on restless legs syndrome as sensory-motor disorder"
+    },
+    {
+        "question": "Can folic acid prevent birth defects like cleft palate?",
+        "in_corpus": true,
+        "rationale": "Index has paper on folic acid antiteratogenic effects on cleft palate"
+    },
+    {
+        "question": "How do you treat children with elbow fractures?",
+        "in_corpus": true,
+        "rationale": "Index has paper on type II supracondylar humerus fractures"
+    },
+    {
+        "question": "What is the best way to manage low cholesterol levels safely?",
+        "in_corpus": true,
+        "rationale": "Index has paper on achieving very low LDL cholesterol levels"
+    },
+    {
+        "question": "Are there racial differences in asthma rates?",
+        "in_corpus": true,
+        "rationale": "Index has paper on racial disparities in asthma prevalence"
+    },
+    {
+        "question": "How do you detect critically ill patients early in hospitals?",
+        "in_corpus": true,
+        "rationale": "Index has paper on early detection of critically ill patients"
+    },
+    {
+        "question": "Does silent low blood sugar affect diabetes management?",
+        "in_corpus": true,
+        "rationale": "Index has paper on silent hypoglycemia in type 1 diabetes"
+    },
+    {
+        "question": "What is the role of patient navigators in cancer treatment adherence?",
+        "in_corpus": true,
+        "rationale": "Index has paper on patient navigation for treatment adherence"
+    },
+    {
+        "question": "Can laparoscopic surgery complications like anastomotic leakage be prevented?",
+        "in_corpus": true,
+        "rationale": "Index has paper on anastomotic complications in laparoscopic surgery"
+    },
+    {
+        "question": "How do doctors manage psychogenic movement disorders?",
+        "in_corpus": true,
+        "rationale": "Index has paper on management of psychogenic movement disorders"
+    },
+    {
+        "question": "Is prostate surgery effective for early-stage prostate cancer?",
+        "in_corpus": true,
+        "rationale": "Index has paper on radical prostatectomy for clinically localized cancer"
+    },
+    {
+        "question": "Can vocal cord paralysis recover on its own?",
+        "in_corpus": true,
+        "rationale": "Index has paper on laryngoscopy predicting vocal fold paralysis recovery"
+    },
+    {
+        "question": "What are the latest breakthroughs in quantum computing?",
+        "in_corpus": false,
+        "rationale": "Not a medical topic at all"
+    },
+    {
+        "question": "How does climate change affect global food production?",
+        "in_corpus": false,
+        "rationale": "Environmental topic, not in medical corpus"
+    },
+    {
+        "question": "What is the effectiveness of CAR-T cell therapy for leukemia?",
+        "in_corpus": false,
+        "rationale": "CAR-T is a newer therapy unlikely in this corpus"
+    },
+    {
+        "question": "How do electric vehicles compare to hydrogen fuel cell cars?",
+        "in_corpus": false,
+        "rationale": "Not a medical topic"
+    },
+    {
+        "question": "What are the neurological effects of long-duration spaceflight?",
+        "in_corpus": false,
+        "rationale": "Space medicine unlikely in this corpus"
+    },
+    {
+        "question": "Can blockchain technology improve healthcare data security?",
+        "in_corpus": false,
+        "rationale": "Tech topic, not in medical research corpus"
+    },
+    {
+        "question": "What role does epigenetics play in aging?",
+        "in_corpus": false,
+        "rationale": "Epigenetics of aging unlikely in this corpus"
+    },
+    {
+        "question": "How effective is deep brain stimulation for treatment-resistant depression?",
+        "in_corpus": false,
+        "rationale": "Specific DBS for depression unlikely in this corpus"
+    },
+    {
+        "question": "What are the environmental health effects of microplastics in drinking water?",
+        "in_corpus": false,
+        "rationale": "Microplastics research unlikely in this corpus"
+    },
+    {
+        "question": "Can gene therapy cure sickle cell disease?",
+        "in_corpus": false,
+        "rationale": "Gene therapy for sickle cell unlikely in this corpus"
+    },
+    {
+        "question": "What is the impact of remote work on employee mental health?",
+        "in_corpus": false,
+        "rationale": "Workplace psychology not in medical research corpus"
+    },
+    {
+        "question": "How do wildfires affect respiratory health in nearby communities?",
+        "in_corpus": false,
+        "rationale": "Wildfire health effects unlikely in this corpus"
+    }
+]

@@ -20,7 +20,7 @@ class HealthResponse(BaseModel):
     status: str
     llm_provider: str
     index_size: int
-    hybrid_search: bool
+    retrieval_mode: str
     reranker: bool
 
 
@@ -40,6 +40,6 @@ def health(pipeline: RAGPipeline = Depends(get_pipeline)):
         index_size=len(pipeline.retriever.vector_store)
         if hasattr(pipeline.retriever, "vector_store")
         else -1,
-        hybrid_search=settings.use_hybrid_search,
+        retrieval_mode=settings.retrieval_mode,
         reranker=settings.use_reranker,
     )

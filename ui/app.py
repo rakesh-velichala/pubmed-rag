@@ -236,7 +236,7 @@ with st.sidebar:
         st.markdown(f"**Status:** :green[Healthy]")
         st.markdown(f"**LLM:** `{health['llm_provider']}`")
         st.markdown(f"**Index size:** {health['index_size']:,} chunks")
-        st.markdown(f"**Hybrid search:** {'On' if health['hybrid_search'] else 'Off'}")
+        st.markdown(f"**Retrieval:** `{health['retrieval_mode']}`")
         st.markdown(f"**Reranker:** {'On' if health['reranker'] else 'Off'}")
     else:
         st.markdown("### System Status")

@@ -1,0 +1,152 @@
+[
+    {
+        "question": "What is the relationship between diabetes and coronary artery disease?",
+        "in_corpus": true,
+        "rationale": "Dataset has papers on diabetes and coronary lesions"
+    },
+    {
+        "question": "Does physical activity during pregnancy reduce risk of depression after delivery?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on exercise during pregnancy and postnatal depression"
+    },
+    {
+        "question": "How effective is hyperbaric oxygen therapy for treating skin infections?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on necrotizing fasciitis and hyperbaric oxygenation"
+    },
+    {
+        "question": "Is vitamin D deficiency common in children with celiac disease?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on vitamin D deficiency in pediatric celiac disease"
+    },
+    {
+        "question": "What are the outcomes of emergency surgery in high-risk patients?",
+        "in_corpus": true,
+        "rationale": "Dataset has papers on emergency surgery mortality and APACHE scores"
+    },
+    {
+        "question": "Can blood infections from central lines be completely eliminated in hospitals?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on zero CLABSI rates"
+    },
+    {
+        "question": "Does wearing headgear in contact sports prevent concussions?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on rugby headgear and concussion"
+    },
+    {
+        "question": "What is the link between arsenic exposure and diabetes?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on diabetes in art glass workers with arsenic exposure"
+    },
+    {
+        "question": "How does living in cities affect the risk of chronic diseases?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on urban environment and non-communicable disease in Thailand"
+    },
+    {
+        "question": "Is low albumin level a risk factor for worse outcomes in gastric cancer?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on hypoalbuminemia as prognostic factor in gastric cancer"
+    },
+    {
+        "question": "What is the role of programmed cell death in plant biology?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on mitochondria and PCD in lace plants"
+    },
+    {
+        "question": "How does Parkinson's disease affect a patient's ability to walk?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on knee strength, stability and ambulation in Parkinson's"
+    },
+    {
+        "question": "Is laparoscopic surgery safe for patients with Crohn's disease complications?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on laparoscopic ileocolic resections in Crohn's patients"
+    },
+    {
+        "question": "Do ACE inhibitor medications have any common side effects that doctors overlook?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on physician awareness of ACE inhibitor side effects"
+    },
+    {
+        "question": "Can cigarette tax increases actually reduce smoking rates?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on cigarette tax and retail prices in China"
+    },
+    {
+        "question": "Does leakage at the surgical site affect recovery after rectal cancer surgery?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on anastomotic leakage after rectal resection"
+    },
+    {
+        "question": "Are children's hearing affected by pre-eclampsia during pregnancy?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on hearing loss as complication of pre-eclampsia"
+    },
+    {
+        "question": "Do parents understand their child's weight status after BMI screening?",
+        "in_corpus": true,
+        "rationale": "Dataset has paper on parent recall of BMI screening information"
+    },
+    {
+        "question": "What are the latest treatments for COVID-19?",
+        "in_corpus": false,
+        "rationale": "COVID-19 papers unlikely in this dataset (pre-2020 focus)"
+    },
+    {
+        "question": "How effective are mRNA vaccines compared to traditional vaccines?",
+        "in_corpus": false,
+        "rationale": "mRNA vaccine topic unlikely in this corpus"
+    },
+    {
+        "question": "What is the role of CRISPR gene editing in cancer treatment?",
+        "in_corpus": false,
+        "rationale": "CRISPR therapy topic unlikely in this corpus"
+    },
+    {
+        "question": "How does artificial intelligence assist in diagnosing skin cancer?",
+        "in_corpus": false,
+        "rationale": "AI diagnostics topic unlikely in this corpus"
+    },
+    {
+        "question": "What are the mental health effects of social media on teenagers?",
+        "in_corpus": false,
+        "rationale": "Social media and mental health not a medical research topic in this corpus"
+    },
+    {
+        "question": "Can psychedelic drugs be used to treat depression?",
+        "in_corpus": false,
+        "rationale": "Psychedelic therapy unlikely in this corpus"
+    },
+    {
+        "question": "What are the long-term effects of microplastics on human health?",
+        "in_corpus": false,
+        "rationale": "Microplastics health effects unlikely in this corpus"
+    },
+    {
+        "question": "How effective is intermittent fasting for weight loss?",
+        "in_corpus": false,
+        "rationale": "Intermittent fasting unlikely as a specific topic in this corpus"
+    },
+    {
+        "question": "What causes long COVID and how is it treated?",
+        "in_corpus": false,
+        "rationale": "Long COVID not in this dataset"
+    },
+    {
+        "question": "Is there a connection between gut bacteria and Alzheimer's disease?",
+        "in_corpus": false,
+        "rationale": "Gut microbiome-Alzheimer's link unlikely in this corpus"
+    },
+    {
+        "question": "How do monoclonal antibodies work in treating autoimmune diseases?",
+        "in_corpus": false,
+        "rationale": "Specific monoclonal antibody therapy unlikely in this corpus"
+    },
+    {
+        "question": "What are the risks of robotic surgery compared to traditional surgery?",
+        "in_corpus": false,
+        "rationale": "Robotic surgery comparison unlikely in this corpus"
+    }
+]

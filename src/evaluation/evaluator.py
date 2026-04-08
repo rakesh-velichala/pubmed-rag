@@ -105,7 +105,7 @@ def run_evaluation(
         "timestamp": datetime.now().isoformat(),
         "sample_size": sample_size,
         "llm_provider": pipeline.llm.name,
-        "use_hybrid_search": settings.use_hybrid_search,
+        "retrieval_mode": settings.retrieval_mode,
         "use_reranker": settings.use_reranker,
         "metrics": {k: float(v) for k, v in results.items()},
     }

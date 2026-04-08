@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Can blood tests predict who will develop type 1 diabetes?",
+    "in_corpus": true,
+    "status": "NO MATCH",
+    "expected": "ANSWERED",
+    "correct": false,
+    "top_score": -7.213397026062012,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 8772.913932800293
+  },
+  {
+    "question": "What are the treatment options for ruptured abdominal aortic aneurysm?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 3.9490859508514404,
+    "answer": "According to abstract [1], one of the treatment options for ruptured abdominal aortic aneurysm (rAAA) is endovascular repair, specifically endovascular aortic aneurysm repair (EVAR). \n\n[PubID: 2423203",
+    "latency_ms": 14548.955202102661
+  },
+  {
+    "question": "Does sleep apnea increase the risk of heart disease?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": -1.05696439743042,
+    "answer": "Yes, sleep apnea is associated with an increased risk of heart disease.\n\nAccording to study 3, SAS (sleep apnea syndrome) was diagnosed in 91% of patients who had sustained an AMI (acute myocardial in",
+    "latency_ms": 29466.986894607544
+  },
+  {
+    "question": "How does Hepatitis C spread in Africa?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 5.715442657470703,
+    "answer": "According to abstract [1], Hepatitis C virus (HCV) transmission in West Africa occurs through sexual intercourse. Specifically, individuals from certain ethnic groups and regions north of Bissau are a",
+    "latency_ms": 16485.748052597046
+  },
+  {
+    "question": "Are antipsychotic drugs effective for treating mental disorders?",
+    "in_corpus": true,
+    "status": "NO MATCH",
+    "expected": "ANSWERED",
+    "correct": false,
+    "top_score": 0.7206407785415649,
+    "answer": "No relevant articles were found in the database for this question. The retrieved abstracts did not directly address your query.",
+    "latency_ms": 286.96298599243164
+  },
+  {
+    "question": "Does physical education improve movement skills in children?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 8.063945770263672,
+    "answer": "Yes, physical education improves movement skills in children.\n\nAccording to the abstract of PubID: 12649058, the intervention delivered substantial improvements in every fundamental movement skill (FM",
+    "latency_ms": 17724.72381591797
+  },
+  {
+    "question": "How is restless legs syndrome diagnosed and treated?",
+    "in_corpus": true,
+    "status": "NO MATCH",
+    "expected": "ANSWERED",
+    "correct": false,
+    "top_score": 0.7034812569618225,
+    "answer": "No relevant articles were found in the database for this question. The retrieved abstracts did not directly address your query.",
+    "latency_ms": 222.82814979553223
+  },
+  {
+    "question": "Can folic acid prevent birth defects like cleft palate?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 4.723636150360107,
+    "answer": "According to abstract [2], folic acid has a partial ameliorating effect on the teratogenicity of procarbazine given to pregnant rats, resulting in reduced cleft-associated microgenia and microglossia.",
+    "latency_ms": 28854.049921035767
+  },
+  {
+    "question": "How do you treat children with elbow fractures?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": -0.010638292878866196,
+    "answer": "Based on the provided PubMed abstracts, it appears that there are different treatment approaches for children with elbow fractures.\n\nFor type II supracondylar humerus fractures (SCHFs), a study sugges",
+    "latency_ms": 33629.984855651855
+  },
+  {
+    "question": "What is the best way to manage low cholesterol levels safely?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": -1.247534990310669,
+    "answer": "There is no direct evidence from the provided abstracts that specifically addresses the best way to manage low cholesterol levels safely.\n\nHowever, abstract [1] suggests that achieving very low calcul",
+    "latency_ms": 23613.019943237305
+  },
+  {
+    "question": "Are there racial differences in asthma rates?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 5.597896099090576,
+    "answer": "Yes, there are racial differences in asthma rates.\n\nAmong black patients, asthma prevalence was not independently associated with increased asthma prevalence (OR 1.05, 95% CI 0.83-1.33) [PubID: 187733",
+    "latency_ms": 15594.220161437988
+  },
+  {
+    "question": "How do you detect critically ill patients early in hospitals?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 4.929376125335693,
+    "answer": "The provided context does not directly address how to detect critically ill patients early in hospitals.\n\nHowever, one study mentions that \"early detection of critically ill patients together with the",
+    "latency_ms": 12496.05917930603
+  },
+  {
+    "question": "Does silent low blood sugar affect diabetes management?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 0.2806248664855957,
+    "answer": "Yes, silent low blood sugar affects diabetes management.\n\nAccording to abstract [1], silent hypoglycemia was detected in 64.5% of patients and nighttime episodes of hypoglycemia lasted longer than day",
+    "latency_ms": 17748.22473526001
+  },
+  {
+    "question": "What is the role of patient navigators in cancer treatment adherence?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 2.2261271476745605,
+    "answer": "According to abstract [1], patient navigators can increase mammography adherence in a previously nonadherent population by making the screening appointment while the patient is on the phone. This sugg",
+    "latency_ms": 15570.644855499268
+  },
+  {
+    "question": "Can laparoscopic surgery complications like anastomotic leakage be prevented?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 4.995602607727051,
+    "answer": "The provided abstracts do not directly address whether laparoscopic surgery complications like anastomotic leakage can be prevented. However, they suggest that routine intraoperative endoscopy (RIOE) ",
+    "latency_ms": 36180.22298812866
+  },
+  {
+    "question": "How do doctors manage psychogenic movement disorders?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 5.266075611114502,
+    "answer": "According to abstract [1], doctors manage psychogenic movement disorders by using a non-judgmental approach and providing empathy. They may also consider prescribing placebo therapy, as seen in the ca",
+    "latency_ms": 11595.146894454956
+  },
+  {
+    "question": "Is prostate surgery effective for early-stage prostate cancer?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 2.5527491569519043,
+    "answer": "Yes, prostate surgery (radical prostatectomy) is effective for early-stage prostate cancer.\n\nAccording to study 2, radical prostatectomy administered to a consecutive unselected series of advanced, no",
+    "latency_ms": 31146.220207214355
+  },
+  {
+    "question": "Can vocal cord paralysis recover on its own?",
+    "in_corpus": true,
+    "status": "ANSWERED",
+    "expected": "ANSWERED",
+    "correct": true,
+    "top_score": 2.248527765274048,
+    "answer": "According to abstract [1] PubID: 25399681, among the 66 candidates with unilateral vocal fold paralysis without a progressive lesion or arytenoid dislocation, 15 recovered. This suggests that some cas",
+    "latency_ms": 13574.580907821655
+  },
+  {
+    "question": "What are the latest breakthroughs in quantum computing?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -8.672775268554688,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 5965.914726257324
+  },
+  {
+    "question": "How does climate change affect global food production?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -10.901067733764648,
+    "answer": "No relevant articles were found in the database for this question. The provided abstract does not address climate change or its effects on global food production.",
+    "latency_ms": 5572.054862976074
+  },
+  {
+    "question": "What is the effectiveness of CAR-T cell therapy for leukemia?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -8.75450325012207,
+    "answer": "No relevant articles were found in the database for this question. The provided context directly discusses wrist arthrodesis and its outcomes after distal radius resection for giant cell tumor, but do",
+    "latency_ms": 9135.969161987305
+  },
+  {
+    "question": "How do electric vehicles compare to hydrogen fuel cell cars?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -11.195647239685059,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 5465.296030044556
+  },
+  {
+    "question": "What are the neurological effects of long-duration spaceflight?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -8.973057746887207,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 7161.923885345459
+  },
+  {
+    "question": "Can blockchain technology improve healthcare data security?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -3.4022538661956787,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 8891.468048095703
+  },
+  {
+    "question": "What role does epigenetics play in aging?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -9.042659759521484,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 4157.17887878418
+  },
+  {
+    "question": "How effective is deep brain stimulation for treatment-resistant depression?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -3.649038314819336,
+    "answer": "No relevant articles were found in the database for this question. The provided abstract does not mention treatment-resistant depression or deep brain stimulation for its treatment.",
+    "latency_ms": 4930.488109588623
+  },
+  {
+    "question": "What are the environmental health effects of microplastics in drinking water?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -10.770428657531738,
+    "answer": "No relevant articles were found in the database for this question. The provided abstract does not mention microplastics or their environmental health effects in drinking water.",
+    "latency_ms": 5974.332094192505
+  },
+  {
+    "question": "Can gene therapy cure sickle cell disease?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -5.699295997619629,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 5295.738935470581
+  },
+  {
+    "question": "What is the impact of remote work on employee mental health?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -5.6918745040893555,
+    "answer": "No relevant articles were found in the database for this question. The provided abstract does not directly address the impact of remote work on employee mental health. It discusses a health plan-drive",
+    "latency_ms": 8399.410963058472
+  },
+  {
+    "question": "How do wildfires affect respiratory health in nearby communities?",
+    "in_corpus": false,
+    "status": "NO MATCH",
+    "expected": "NO MATCH",
+    "correct": true,
+    "top_score": -11.207321166992188,
+    "answer": "No relevant articles were found in the database for this question.",
+    "latency_ms": 6430.881023406982
+  }
+]
