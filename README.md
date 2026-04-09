@@ -48,9 +48,10 @@ The question field (paper title) is stored as metadata only, not in the chunk te
 
 | Metric | Score |
 |--------|:-----:|
-| Faithfulness | 0.87 |
-| Answer Relevancy | 0.94 |
-| Context Precision | 1.00 |
+| Faithfulness | 0.89 |
+| Answer Relevancy | 0.93 |
+| Context Precision | 0.97 |
+| Threshold Accuracy | 86% |
 | Out-of-corpus rejection | 100% |
 
 ### Comparison of All Approaches
@@ -61,18 +62,19 @@ The question field (paper title) is stored as metadata only, not in the chunk te
 | 2 | Hybrid (RRF) | No | Llama 3.2 3B | 76% | 0.84 | 0.85 | 0.94 |
 | 3 | Hybrid (RRF) | Yes | Llama 3.2 3B | 80% | 0.83 | 0.79 | 0.94 |
 | 4 | Dense | Yes | Llama 3.2 3B | 86% | 0.84 | 0.67 | 0.98 |
-| 5 | Augmented | Yes | Llama 3.2 3B | **90%** | 0.76 | 0.52 | 0.89 |
-| 6 | Dense | Yes | GPT-3.5-turbo | 80%* | **0.87** | **0.94** | **1.00** |
+| 5 | Augmented* | Yes | Llama 3.2 3B | **90%** | 0.76 | 0.52 | 0.89 |
+| 6 | Dense | Yes | GPT-3.5-turbo | 86% | **0.89** | **0.93** | 0.97 |
 
-*\*Experiment 6's lower accuracy reflects GPT-3.5 correctly refusing to answer from weak context — better behavior than Llama forcing answers from tangential chunks.*
+*\*Augmented retrieval: a custom approach using dense retrieval as primary, with top-2 BM25 results added as a safety net for keyword matches that dense embeddings miss.*
 
 ### Key Insights
 
-1. **LLM quality is the main bottleneck** — switching from Llama 3.2 3B to GPT-3.5-turbo improved answer relevancy by +0.27 (0.67 → 0.94), with the same retrieval pipeline
-2. **Reranker improves precision significantly** — cross-encoder pushes context precision from 0.88 to 0.98-1.00, ensuring only relevant chunks reach the LLM
+1. **LLM quality is the main bottleneck** — switching from Llama 3.2 3B to GPT-3.5-turbo improved answer relevancy by +0.26 (0.67 → 0.93) and faithfulness by +0.05 (0.84 → 0.89), with the same retrieval pipeline
+2. **Reranker improves precision significantly** — cross-encoder pushes context precision from 0.88 to 0.97-0.98, ensuring only relevant chunks reach the LLM
 3. **Hybrid search (RRF) hurt overall accuracy** — it reshuffled rankings and pushed relevant chunks below the cosine threshold, though it helped on specific keyword-dependent queries (e.g., medical abbreviations like "OSA" for "sleep apnea")
 4. **Out-of-corpus rejection was perfect (100%)** across all configurations — the 0.75 cosine threshold reliably prevents hallucination on irrelevant queries
-5. **Medical abbreviations are a retrieval failure mode** — dense embeddings and BM25 both struggle when queries use full terms ("sleep apnea") but relevant chunks use abbreviations ("OSA")
+5. **Medical abbreviations are a retrieval failure mode** — dense embeddings and BM25 both struggle when queries use full terms ("sleep apnea") but relevant chunks use abbreviations ("OSA"). Query expansion or medical-specific embeddings would address this
+6. **Prompt engineering matters** — initial prompts were too strict, causing GPT-3.5 to reject valid medical context that used different terminology (e.g., "neural tube defects" for "birth defects"). Adjusting the prompt to handle medical terminology variations recovered these cases
 
 ### Known Limitations & Future Improvements
 
