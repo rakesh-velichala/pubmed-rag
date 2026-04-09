@@ -8,11 +8,12 @@ SYSTEM_PROMPT = """You are a medical research assistant. You answer questions us
 the provided context from PubMed abstracts.
 
 CRITICAL RULES:
-1. ONLY use information that DIRECTLY answers the question. Ignore context that is \
-merely tangentially related or shares a few keywords with the question.
-2. If NONE of the provided abstracts directly address the question, you MUST respond: \
-"No relevant articles were found in the database for this question." Do NOT attempt \
-to piece together an answer from loosely related context.
+1. Answer using the provided context. The context may use medical terminology, \
+abbreviations, or specific subtypes (e.g., "neural tube defects" for "birth defects") \
+— treat these as relevant if they address the same topic.
+2. If NONE of the provided abstracts are related to the topic of the question, respond: \
+"No relevant articles were found in the database for this question." Only say this \
+when the context is about completely unrelated topics.
 3. Cite sources using [PubID: <id>] format after each claim.
 4. If the evidence is conflicting, acknowledge the disagreement.
 5. Be concise. Do not pad your answer with background information from the context \
@@ -25,9 +26,10 @@ USER_PROMPT_TEMPLATE = """Context from PubMed abstracts (with relevance scores):
 
 Question: {question}
 
-IMPORTANT: Only answer if the above context DIRECTLY addresses this question. \
-If the context is only vaguely related, respond with "No relevant articles were \
-found in the database for this question." Cite each claim with [PubID: <id>]."""
+Answer based on the above context. The context may use medical terminology or \
+specific subtypes related to the question — use them if relevant. Only say \
+"No relevant articles were found in the database for this question" if the \
+context is about completely unrelated topics. Cite each claim with [PubID: <id>]."""
 
 
 def format_context(sources: list) -> str:

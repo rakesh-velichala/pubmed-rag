@@ -59,7 +59,7 @@ class RAGPipeline:
                 query=question,
                 answer="No relevant articles were found in the database for this question. "
                        "The retrieved abstracts did not directly address your query.",
-                sources=candidates,  # still show what was retrieved for transparency
+                sources=[],  # no relevant sources to show
                 llm_provider=self.llm.name,
                 latency_ms=latency,
                 timestamp=datetime.now(),
